@@ -1,0 +1,1 @@
+The purpose of the Calculator application is to provide a mechanism to enter two numbers and to perform various mathematical operations on it.  For example, adding the values, subtracting the values, multiplying the values and dividing the values.
